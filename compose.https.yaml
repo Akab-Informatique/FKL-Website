@@ -1,0 +1,17 @@
+# Optional: HTTPS with an automatic certificate (ports 80 and 443 must be free).
+#   DOMAIN=exemple.com docker compose -f compose.yaml -f compose.https.yaml up -d --build
+services:
+  https:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    command: caddy reverse-proxy --from ${DOMAIN:?Set DOMAIN to the site's domain name} --to web:80
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - caddy_data:/data
+    depends_on:
+      - web
+
+volumes:
+  caddy_data:

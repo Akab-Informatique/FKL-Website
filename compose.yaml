@@ -1,0 +1,7 @@
+services:
+  web:
+    build: .
+    image: fkl-website
+    restart: unless-stopped
+    ports:
+      - "${WEB_PORT:-8080}:80"

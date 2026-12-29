@@ -45,3 +45,31 @@ Puis ouvrir http://localhost:8080.
 2. **Hébergement** : à choisir, avec la date de bascule de fklconstructions.com.
 3. **Avis Google** : la note et le nombre d’avis se mettent à jour à la main.
 4. **Loi 25** : prévoir une politique de confidentialité liée aux formulaires.
+
+## Mise en ligne avec Docker (serveur)
+
+Première installation :
+
+```bash
+git clone https://github.com/Akab-Informatique/FKL-Website.git
+cd FKL-Website
+docker compose up -d --build
+```
+
+Le site répond sur `http://ADRESSE_DU_SERVEUR:8080` (autre port : `WEB_PORT=8090 docker compose up -d --build`).
+
+Avec un nom de domaine et HTTPS (ports 80 et 443 libres, DNS pointé vers le serveur) :
+
+```bash
+echo "DOMAIN=exemple.com" > .env
+docker compose -f compose.yaml -f compose.https.yaml up -d --build
+```
+
+Mise à jour après « Publier sur GitHub » (ajouter les deux `-f` si HTTPS est utilisé) :
+
+```bash
+git pull
+docker compose up -d --build
+```
+
+L’image ne contient que le site public, pas la page de gestion.
