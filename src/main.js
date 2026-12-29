@@ -46,6 +46,7 @@ document.querySelectorAll('.fkl-form').forEach(form => {
   const status = form.querySelector('.form-status');
   const button = form.querySelector('[type=submit]');
   const say = message => { status.textContent = message; status.hidden = !message; };
+  const phone = window.FKL_CONFIG?.phone || '450-760-6649';
   let shownAt = Date.now();
 
   form.querySelectorAll('input[type=file]').forEach(input =>
@@ -59,7 +60,7 @@ document.querySelectorAll('.fkl-form').forEach(form => {
 
     const endpoint = (window.FKL_CONFIG?.endpoints || {})[form.dataset.form];
     if (!endpoint) {
-      say('L’envoi en ligne n’est pas encore activé : votre demande n’a pas été transmise. Appelez-nous au 450-760-6649.');
+      say('L’envoi en ligne n’est pas encore activé : votre demande n’a pas été transmise. Appelez-nous au ' + phone + '.');
       return;
     }
     button.disabled = true;
@@ -70,7 +71,7 @@ document.querySelectorAll('.fkl-form').forEach(form => {
       success.hidden = false;
       success.focus();
     } catch {
-      say('L’envoi a échoué. Réessayez, ou appelez-nous au 450-760-6649.');
+      say('L’envoi a échoué. Réessayez, ou appelez-nous au ' + phone + '.');
     } finally {
       button.disabled = false;
     }

@@ -1,0 +1,694 @@
+{
+  "entreprise": {
+    "telephone": "450-760-6649",
+    "heures": "Lundi au vendredi, 7 h à 17 h",
+    "region": "Joliette et Lanaudière",
+    "territoire": "100 km autour de Joliette",
+    "association": "Membre APCHQ",
+    "rbqToiture": "5844-1288-01",
+    "rbqRevetement": "5787-3614-01",
+    "noteGoogle": "5,0",
+    "nombreAvis": "15",
+    "lienAvis": "https://www.google.com/maps/place/Constructions+Fkl/@45.8571034,-73.5891191,17z/data=!4m6!3m5!1s0x4cc8c3e430015555:0xed0f3c52f931ada8!8m2!3d45.8571034!4d-73.5891191"
+  },
+  "accueil": {
+    "titreOnglet": "FKL Constructions – Couvertures métalliques et revêtements extérieurs",
+    "description": "Toitures métalliques et revêtements extérieurs à Joliette et dans Lanaudière. Membre APCHQ. 450-760-6649.",
+    "toiture": {
+      "surtitre": "Division Prestige",
+      "titre": "Couvertures\nmétalliques",
+      "texte": "Tôle à joints debout, tôle à vis dissimulé et bardeau d’acier, posés avec précision",
+      "image": {
+        "photo": "11f7aae76c05f93cda257c20419b26ef.jpg",
+        "ref": "11f7aae76c05f93cda257c20419b26ef"
+      }
+    },
+    "revetement": {
+      "surtitre": "",
+      "titre": "Revêtements\nextérieurs",
+      "texte": "Métal, fibrociment et bois d’ingénierie pour des façades résidentielles et commerciales d’exception.",
+      "image": {
+        "photo": "90a7a7fb3d98479f18c9710dbf504cd3.jpg",
+        "ref": "90a7a7fb3d98479f18c9710dbf504cd3"
+      }
+    }
+  },
+  "realisations": {
+    "titreOnglet": "Nos réalisations – FKL Constructions",
+    "description": "Toitures métalliques et revêtements extérieurs réalisés par FKL Constructions dans Lanaudière et les environs.",
+    "titre": "Nos réalisations",
+    "texteToiture": "Tôle à joints debout, tôle à vis dissimulées et bardeau d’acier : des toitures résidentielles et commerciales partout dans Lanaudière et les environs.",
+    "texteRevetement": "Casernes, bibliothèques, immeubles à logements et bâtiments industriels : métal, aluminium, Canexel et fibrociment.",
+    "appel": "Et si la prochaine, c’était la vôtre ?",
+    "imageToiture": {
+      "photo": "b76beedb29993c04305dcd9cf644684d.jpg",
+      "ref": "b76beedb29993c04305dcd9cf644684d"
+    },
+    "imageRevetement": {
+      "photo": "e0193e797ef7349030abe6232dc62066.jpg",
+      "ref": "e0193e797ef7349030abe6232dc62066"
+    },
+    "photosToiture": [
+      {
+        "photo": "b76beedb29993c04305dcd9cf644684d.jpg",
+        "description": "Maison au bord d’un lac avec toiture métallique noire",
+        "taille": 8,
+        "ref": "b76beedb29993c04305dcd9cf644684d"
+      },
+      {
+        "photo": "90a7a7fb3d98479f18c9710dbf504cd3.jpg",
+        "description": "Résidence contemporaine noire à flanc de montagne",
+        "taille": 4,
+        "ref": "90a7a7fb3d98479f18c9710dbf504cd3"
+      },
+      {
+        "photo": "e9524eb4e9a20941622d2675ae65de11.jpg",
+        "description": "Maison moderne blanche avec toiture métallique noire",
+        "taille": 4,
+        "ref": "e9524eb4e9a20941622d2675ae65de11"
+      },
+      {
+        "photo": "5b88d7718aec1a508ba28819cce92156.jpg",
+        "description": "Pignon avec toiture métallique noire et revêtement blanc",
+        "taille": 4,
+        "ref": "5b88d7718aec1a508ba28819cce92156"
+      },
+      {
+        "photo": "ada40d5da475ffa6f17740e6261e3f47.jpg",
+        "description": "Maison en brique avec toiture métallique grise",
+        "taille": 4,
+        "ref": "ada40d5da475ffa6f17740e6261e3f47"
+      },
+      {
+        "photo": "e285693ed2d76b1c77a8a773a5a6a800.jpg",
+        "description": "Maison au revêtement de bois vertical et toiture métallique",
+        "taille": 4,
+        "ref": "e285693ed2d76b1c77a8a773a5a6a800"
+      },
+      {
+        "photo": "11f7aae76c05f93cda257c20419b26ef.jpg",
+        "description": "Maison en pierre avec toiture métallique noire, côté piscine",
+        "taille": 8,
+        "ref": "11f7aae76c05f93cda257c20419b26ef"
+      },
+      {
+        "photo": "61fc3f5fa5628b7f176035c4a3c26876.jpg",
+        "description": "Maison en pierre avec toiture métallique noire, vue de face",
+        "taille": 4,
+        "ref": "61fc3f5fa5628b7f176035c4a3c26876"
+      },
+      {
+        "photo": "d9177fd346426ea21a78356fa0fe5fb5.jpg",
+        "description": "Maison blanche avec toiture métallique et lucarnes, en automne",
+        "taille": 4,
+        "ref": "d9177fd346426ea21a78356fa0fe5fb5"
+      },
+      {
+        "photo": "35be5f50bb46172b250fee1cb5bcc7d8.jpg",
+        "description": "Résidence en brique avec toiture métallique noire",
+        "taille": 4,
+        "ref": "35be5f50bb46172b250fee1cb5bcc7d8"
+      },
+      {
+        "photo": "6e195f00b0031c768345b02c00ac88ca.jpg",
+        "description": "Maison en pierre avec toiture métallique noire au bord de l’eau",
+        "taille": 8,
+        "ref": "6e195f00b0031c768345b02c00ac88ca"
+      },
+      {
+        "photo": "896b9b38f03396b2ba66ec8ad251c826.jpg",
+        "description": "Toiture métallique argentée",
+        "taille": 4,
+        "ref": "896b9b38f03396b2ba66ec8ad251c826"
+      },
+      {
+        "photo": "f4914863cf39c2a98d776f24ee3eb006.jpg",
+        "description": "Façade en pierre avec toiture métallique brune",
+        "taille": 4,
+        "ref": "f4914863cf39c2a98d776f24ee3eb006"
+      },
+      {
+        "photo": "373111cde98300d3cec1c975d32dbe8c.jpg",
+        "description": "Maison et garage avec toiture métallique brune",
+        "taille": 4,
+        "ref": "373111cde98300d3cec1c975d32dbe8c"
+      },
+      {
+        "photo": "3ab081d5d986c8288f1d1069840820f5.jpg",
+        "description": "Maison blanche avec toiture métallique brune, vue aérienne",
+        "taille": 4,
+        "ref": "3ab081d5d986c8288f1d1069840820f5"
+      },
+      {
+        "photo": "ad26ea212df2202f04b166afdaade2e0.jpg",
+        "description": "Maison blanche avec toiture mansardée et lucarnes",
+        "taille": 4,
+        "ref": "ad26ea212df2202f04b166afdaade2e0"
+      },
+      {
+        "photo": "3a45079b23f25012cb4fe82ef322c704.jpg",
+        "description": "Pavillon de piscine avec toiture métallique, vue aérienne",
+        "taille": 8,
+        "ref": "3a45079b23f25012cb4fe82ef322c704"
+      },
+      {
+        "photo": "c8f42829797ef0c904fdde32877fa6bd.jpg",
+        "description": "Maison avec galerie et toiture métallique brune",
+        "taille": 4,
+        "ref": "c8f42829797ef0c904fdde32877fa6bd"
+      },
+      {
+        "photo": "4bc9d0ab86c3d996c3b4060eab68ac61.jpg",
+        "description": "Façade avec toiture mansardée noire et lucarnes",
+        "taille": 4,
+        "ref": "4bc9d0ab86c3d996c3b4060eab68ac61"
+      },
+      {
+        "photo": "0613ad75beff5857702a5f9c119a167d.jpg",
+        "description": "Maison ancestrale avec toiture métallique argentée",
+        "taille": 4,
+        "ref": "0613ad75beff5857702a5f9c119a167d"
+      },
+      {
+        "photo": "be853fa274646207a4408c291626bf04.jpg",
+        "description": "Toiture commerciale en tôle blanche",
+        "taille": 4,
+        "ref": "be853fa274646207a4408c291626bf04"
+      },
+      {
+        "photo": "3eba701d14ca98dd9d2dd6539dd219d0.jpg",
+        "description": "Toiture commerciale en tôle, détail des attaches",
+        "taille": 4,
+        "ref": "3eba701d14ca98dd9d2dd6539dd219d0"
+      },
+      {
+        "photo": "a06ce5477b6dbcf99de55ee449e5f0e3.jpg",
+        "description": "Grande toiture commerciale en tôle",
+        "taille": 4,
+        "ref": "a06ce5477b6dbcf99de55ee449e5f0e3"
+      },
+      {
+        "photo": "f0dd5bb9cf3e2b367df3deb612321387.jpg",
+        "description": "Maison blanche avec toiture métallique brune et piscine, vue aérienne",
+        "taille": 8,
+        "ref": "f0dd5bb9cf3e2b367df3deb612321387"
+      },
+      {
+        "photo": "7c9db2a8ce587ef8f23b5ee5963a9fb9.jpg",
+        "description": "Maison moderne à deux étages avec toiture métallique",
+        "taille": 4,
+        "ref": "7c9db2a8ce587ef8f23b5ee5963a9fb9"
+      },
+      {
+        "photo": "3ccfc438073d9c6893f534aa5847eebf.jpg",
+        "description": "Toiture à joints debout, vue rapprochée",
+        "taille": 4,
+        "ref": "3ccfc438073d9c6893f534aa5847eebf"
+      },
+      {
+        "photo": "e1f2afc211d2dafca6877caccec906f7.jpg",
+        "description": "Toiture métallique argentée, vue aérienne",
+        "taille": 4,
+        "ref": "e1f2afc211d2dafca6877caccec906f7"
+      },
+      {
+        "photo": "557c1bdbc708f9fd7375ac130cf370b4.jpg",
+        "description": "Maison de campagne avec toiture métallique grise, vue aérienne",
+        "taille": 4,
+        "ref": "557c1bdbc708f9fd7375ac130cf370b4"
+      },
+      {
+        "photo": "97e79db81208c3b9d9153cc37bfd46a9.jpg",
+        "description": "Toiture à joints debout brune, gros plan",
+        "taille": 4,
+        "ref": "97e79db81208c3b9d9153cc37bfd46a9"
+      },
+      {
+        "photo": "3b9538fd7f8e9772cbd9bc5674053ca0.jpg",
+        "description": "Grande maison de campagne avec toiture métallique grise",
+        "taille": 8,
+        "ref": "3b9538fd7f8e9772cbd9bc5674053ca0"
+      },
+      {
+        "photo": "edc05a681a6d94651e62ca40a3e557c4.jpg",
+        "description": "Maison neuve avec toiture métallique noire en cours de finition",
+        "taille": 4,
+        "ref": "edc05a681a6d94651e62ca40a3e557c4"
+      },
+      {
+        "photo": "69886bdaa1d5c39499eafaff79e01c95.jpg",
+        "description": "Grande résidence avec toiture métallique blanche",
+        "taille": 4,
+        "ref": "69886bdaa1d5c39499eafaff79e01c95"
+      },
+      {
+        "photo": "0752fdfcf35948c907494b0eddb2376d.jpg",
+        "description": "Toiture à quatre versants, vue aérienne",
+        "taille": 4,
+        "ref": "0752fdfcf35948c907494b0eddb2376d"
+      },
+      {
+        "photo": "0d2bac9bed8c90a080a10824ad1e1e86.jpg",
+        "description": "Toiture métallique grise, vue du ciel",
+        "taille": 4,
+        "ref": "0d2bac9bed8c90a080a10824ad1e1e86"
+      },
+      {
+        "photo": "23290e1fc2361aad142c3c9bb8b7fa1a.jpg",
+        "description": "Long bâtiment avec toiture métallique grise, vue aérienne",
+        "taille": 4,
+        "ref": "23290e1fc2361aad142c3c9bb8b7fa1a"
+      },
+      {
+        "photo": "6aec9eed76782b84ff109c19326f2cb0.jpg",
+        "description": "Maison et garage avec toiture métallique grise",
+        "taille": 4,
+        "ref": "6aec9eed76782b84ff109c19326f2cb0"
+      }
+    ],
+    "photosRevetement": [
+      {
+        "photo": "e0193e797ef7349030abe6232dc62066.jpg",
+        "description": "Immeuble à logements avec revêtement façon bois, pierre et acier",
+        "taille": 8,
+        "ref": "e0193e797ef7349030abe6232dc62066"
+      },
+      {
+        "photo": "6f4eec546bb8408c3e0f92bbb29814a8.jpg",
+        "description": "8-plex Valcourt à Laval, façade complète",
+        "taille": 4,
+        "ref": "6f4eec546bb8408c3e0f92bbb29814a8"
+      },
+      {
+        "photo": "6376ccce53f0d5f2a2c325a15d56d180.jpg",
+        "description": "Immeuble à logements, revêtement façon bois",
+        "taille": 4,
+        "ref": "6376ccce53f0d5f2a2c325a15d56d180"
+      },
+      {
+        "photo": "66aacb5e1624b03f0cb7e6e8c21c1aef.jpg",
+        "description": "Immeuble à logements, entrée avec colonnes de bois",
+        "taille": 4,
+        "ref": "66aacb5e1624b03f0cb7e6e8c21c1aef"
+      },
+      {
+        "photo": "bc326701661cd4ae10bd5c865ebb2fae.jpg",
+        "description": "Immeuble à logements, façade façon bois et pierre",
+        "taille": 4,
+        "ref": "bc326701661cd4ae10bd5c865ebb2fae"
+      },
+      {
+        "photo": "5af9bcebf75130d0a21960d0c50b7c00.jpg",
+        "description": "8-plex Valcourt à Laval, revêtement façon bois",
+        "taille": 3,
+        "ref": "5af9bcebf75130d0a21960d0c50b7c00"
+      },
+      {
+        "photo": "7e94fc397cade6ff5e406d6bed29b493.jpg",
+        "description": "8-plex Valcourt à Laval en cours de revêtement",
+        "taille": 3,
+        "ref": "7e94fc397cade6ff5e406d6bed29b493"
+      },
+      {
+        "photo": "2d363cfd1c4adc04d122034fa5b312df.jpg",
+        "description": "Caserne de Sainte-Sophie, portes de garage",
+        "taille": 3,
+        "ref": "2d363cfd1c4adc04d122034fa5b312df"
+      },
+      {
+        "photo": "f93c9a13e51e84d29e0997ac9abb804f.jpg",
+        "description": "Caserne de Sainte-Sophie, entrée et revêtement",
+        "taille": 3,
+        "ref": "f93c9a13e51e84d29e0997ac9abb804f"
+      },
+      {
+        "photo": "30cac9a0872eee102096b8a1e577a1bc.jpg",
+        "description": "Caserne de Sainte-Sophie, revêtement Canexel",
+        "taille": 4,
+        "ref": "30cac9a0872eee102096b8a1e577a1bc"
+      },
+      {
+        "photo": "37a9b4c94139f8fd29637a31314ff646.jpg",
+        "description": "Revêtement d’aluminium PR100 de Panfab",
+        "taille": 8,
+        "ref": "37a9b4c94139f8fd29637a31314ff646"
+      },
+      {
+        "photo": "27c9bca70dddf68686a0b98a206193d3.jpg",
+        "description": "Façade en aluminium PR100 de Panfab et brique",
+        "taille": 4,
+        "ref": "27c9bca70dddf68686a0b98a206193d3"
+      },
+      {
+        "photo": "365ab618a5d1290d01fdfb390a169a64.jpg",
+        "description": "Revêtement PR100 de Panfab, vue d’ensemble",
+        "taille": 4,
+        "ref": "365ab618a5d1290d01fdfb390a169a64"
+      },
+      {
+        "photo": "efac377ff53ce14619e4e099e9b7e769.jpg",
+        "description": "Bâtiment commercial en acier, portes de garage",
+        "taille": 4,
+        "ref": "efac377ff53ce14619e4e099e9b7e769"
+      },
+      {
+        "photo": "eee66bd1aa6dd5e6ef1b85ba80e1a485.jpg",
+        "description": "Bâtiment commercial avec revêtement d’acier gris",
+        "taille": 8,
+        "ref": "eee66bd1aa6dd5e6ef1b85ba80e1a485"
+      },
+      {
+        "photo": "f43de8c31b19a769664513df4000e32d.jpg",
+        "description": "Tôle industrielle, projet Air Canada",
+        "taille": 4,
+        "ref": "f43de8c31b19a769664513df4000e32d"
+      },
+      {
+        "photo": "523c9195b45d7e11f5b0b8ed56c89a5d.jpg",
+        "description": "Tôle industrielle, projet Air Canada, vue d’ensemble",
+        "taille": 3,
+        "ref": "523c9195b45d7e11f5b0b8ed56c89a5d"
+      },
+      {
+        "photo": "ff7fbb9cc6697f9591c0fa3bbf3ce1c7.jpg",
+        "description": "Tôle industrielle, projet Air Canada, détail",
+        "taille": 3,
+        "ref": "ff7fbb9cc6697f9591c0fa3bbf3ce1c7"
+      },
+      {
+        "photo": "0f9f81c5d2525ea4a2eaa2f7798792c9.jpg",
+        "description": "Panneaux Panfab 3,2 mm, dessous de marquise",
+        "taille": 3,
+        "ref": "0f9f81c5d2525ea4a2eaa2f7798792c9"
+      },
+      {
+        "photo": "99674b09ba61cccca1f97812a22c3e57.jpg",
+        "description": "Marquise en panneaux Panfab",
+        "taille": 3,
+        "ref": "99674b09ba61cccca1f97812a22c3e57"
+      },
+      {
+        "photo": "506e776dca695a9526c0f54a03c7dc3f.jpg",
+        "description": "Bâtiment industriel avec revêtement d’acier",
+        "taille": 4,
+        "ref": "506e776dca695a9526c0f54a03c7dc3f"
+      },
+      {
+        "photo": "4c1be0cc4793ef6c2110b3898b5d715f.jpg",
+        "description": "Bâtiment industriel en acier, vue d’angle",
+        "taille": 4,
+        "ref": "4c1be0cc4793ef6c2110b3898b5d715f"
+      },
+      {
+        "photo": "f065ed29672c1e0971af9ac6bdb3d70c.jpg",
+        "description": "Bâtiment industriel en acier avec fenêtres",
+        "taille": 4,
+        "ref": "f065ed29672c1e0971af9ac6bdb3d70c"
+      },
+      {
+        "photo": "b624dc2f0d6531e33e84cd944e4b078a.jpg",
+        "description": "Panneaux Panfab, entrée commerciale",
+        "taille": 4,
+        "ref": "b624dc2f0d6531e33e84cd944e4b078a"
+      },
+      {
+        "photo": "4afce28def5a03679fd1b1f6371a4cf1.jpg",
+        "description": "Projet Artemis à Saint-Jérôme, façade en acier et brique",
+        "taille": 8,
+        "ref": "4afce28def5a03679fd1b1f6371a4cf1"
+      },
+      {
+        "photo": "84b9fc39c9ddebc3e73d2c31a702ef49.jpg",
+        "description": "Projet Artemis à Saint-Jérôme, acier Vicwest et brique",
+        "taille": 4,
+        "ref": "84b9fc39c9ddebc3e73d2c31a702ef49"
+      },
+      {
+        "photo": "3068380275d814becc0b7d81755d34e2.jpg",
+        "description": "Projet Artemis à Saint-Jérôme, revêtement d’acier",
+        "taille": 4,
+        "ref": "3068380275d814becc0b7d81755d34e2"
+      },
+      {
+        "photo": "e054124bb12ca4c0f00dd7aff03aa664.jpg",
+        "description": "Façade industrielle en acier",
+        "taille": 4,
+        "ref": "e054124bb12ca4c0f00dd7aff03aa664"
+      },
+      {
+        "photo": "078394c53839c386dc7841f67d078c1f.jpg",
+        "description": "Caserne de pompiers de Sainte-Sophie, façade",
+        "taille": 8,
+        "ref": "078394c53839c386dc7841f67d078c1f"
+      },
+      {
+        "photo": "e681756d26e62e1708704f746d273250.jpg",
+        "description": "Caserne de Sainte-Sophie, mur en Canexel",
+        "taille": 4,
+        "ref": "e681756d26e62e1708704f746d273250"
+      },
+      {
+        "photo": "065120a431b95ce052dde81c6e5f6101.jpg",
+        "description": "Caserne de pompiers de Sainte-Sophie, vue aérienne",
+        "taille": 4,
+        "ref": "065120a431b95ce052dde81c6e5f6101"
+      },
+      {
+        "photo": "3d7982099e0591b64a444064ed4e1577.jpg",
+        "description": "Caserne de pompiers de Sainte-Sophie, Canexel et acier",
+        "taille": 4,
+        "ref": "3d7982099e0591b64a444064ed4e1577"
+      },
+      {
+        "photo": "e87b1701df672450083bed9bba20fdd1.jpg",
+        "description": "Bibliothèque de Rosemère, vue aérienne",
+        "taille": 4,
+        "ref": "e87b1701df672450083bed9bba20fdd1"
+      },
+      {
+        "photo": "4aae6b98374439dfc71e80adb734283f.jpg",
+        "description": "Immeuble à logements, revêtement façon bois et acier noir",
+        "taille": 8,
+        "ref": "4aae6b98374439dfc71e80adb734283f"
+      },
+      {
+        "photo": "c00395bac7a7ab7eb8debfe97a690a8e.jpg",
+        "description": "Immeuble à logements, vue d’ensemble",
+        "taille": 4,
+        "ref": "c00395bac7a7ab7eb8debfe97a690a8e"
+      },
+      {
+        "photo": "6472764b7c17c1e59ae1a00e27277737.jpg",
+        "description": "Bibliothèque de Rosemère, Canexel et acier",
+        "taille": 3,
+        "ref": "6472764b7c17c1e59ae1a00e27277737"
+      },
+      {
+        "photo": "3d5bf3aec5060ec99832618498fdd284.jpg",
+        "description": "Revêtement d’acier ondulé, détail",
+        "taille": 3,
+        "ref": "3d5bf3aec5060ec99832618498fdd284"
+      },
+      {
+        "photo": "2a56de51493556828e243d7ab74ea414.jpg",
+        "description": "Isolant et sous-structure, projet Air Canada",
+        "taille": 3,
+        "ref": "2a56de51493556828e243d7ab74ea414"
+      },
+      {
+        "photo": "12ffc2521dc3f1a3fdc51868332a1119.jpg",
+        "description": "Sous-structure et revêtement, projet Air Canada",
+        "taille": 3,
+        "ref": "12ffc2521dc3f1a3fdc51868332a1119"
+      }
+    ],
+    "texteToitureMobile": "Tôle à joints debout, tôle à vis dissimulées et bardeau d’acier, partout dans Lanaudière et les environs."
+  },
+  "soumission": {
+    "titreOnglet": "Demande de soumission – FKL Constructions",
+    "description": "Soumission gratuite et sans engagement pour votre toiture métallique ou votre revêtement extérieur.",
+    "surtitre": "Soumission gratuite et sans engagement",
+    "titre": "Demande de soumission",
+    "texteToiture": "Toiture neuve ou remplacement : tôle à joints debout, tôle à vis dissimulées ou bardeau d’acier.",
+    "texteRevetement": "Façades résidentielles et commerciales : métal, fibrociment et bois d’ingénierie.",
+    "imageToiture": {
+      "photo": "61fc3f5fa5628b7f176035c4a3c26876.jpg",
+      "ref": "61fc3f5fa5628b7f176035c4a3c26876"
+    },
+    "imageRevetement": {
+      "photo": "90a7a7fb3d98479f18c9710dbf504cd3.jpg",
+      "ref": "90a7a7fb3d98479f18c9710dbf504cd3"
+    }
+  },
+  "emplois": {
+    "titreOnglet": "Emplois – FKL Constructions",
+    "description": "FKL embauche : ferblantiers-couvreurs, poseurs de revêtement extérieur et manœuvres dans Lanaudière.",
+    "titre": "Bâtis ta carrière\navec FKL",
+    "texte": "T’es tanné de travailler pour une compagnie qui a pas à cœur ton développement et ton confort ? On cherche des gens fiers de leur travail, en toiture comme en revêtement.",
+    "image": {
+      "photo": "4afce28def5a03679fd1b1f6371a4cf1.jpg",
+      "ref": "4afce28def5a03679fd1b1f6371a4cf1"
+    },
+    "introPourquoi": "Une entreprise en croissance qui mise sur la qualité, et qui sait que la qualité commence par l’équipe.",
+    "raisons": [
+      {
+        "titre": "Convention Commercial & Plus",
+        "texte": "Nos équipes de revêtement travaillent sous la nouvelle convention Commercial & Plus."
+      },
+      {
+        "titre": "Des chantiers dont on est fiers",
+        "texte": "Toitures résidentielles haut de gamme, casernes, bibliothèques, bâtiments industriels : jamais deux jobs pareilles."
+      },
+      {
+        "titre": "Tu progresses avec nous",
+        "texte": "Les apprentis travaillent aux côtés de compagnons d’expérience pour apprendre le métier comme il faut."
+      },
+      {
+        "titre": "Une équipe jeune et dynamique",
+        "texte": "Une entreprise d’ici, fondée en 2018 dans Lanaudière, où ton opinion compte vraiment."
+      }
+    ],
+    "postes": [
+      {
+        "division": "Division toiture",
+        "titre": "Ferblantier-couvreur",
+        "niveau": "Compagnon ou apprenti",
+        "texte": "Pose de tôle à joints debout, de tôle à vis dissimulées et de bardeau d’acier sur des toitures résidentielles et commerciales."
+      },
+      {
+        "division": "Division façade",
+        "titre": "Poseur de revêtement extérieur",
+        "niveau": "Compagnon ou apprenti",
+        "texte": "Installation de revêtements d’acier, d’aluminium, de Canexel et de fibrociment, de la sous-structure jusqu’aux finitions."
+      },
+      {
+        "division": "Les deux divisions",
+        "titre": "Manœuvre en construction",
+        "niveau": "Aucune expérience requise",
+        "texte": "Tu veux entrer dans l’industrie ? Commence comme manœuvre et apprends le métier sur nos chantiers."
+      }
+    ],
+    "introCandidature": "Remplis le formulaire, ça prend deux minutes. Pas de CV ? Pas grave, envoie quand même ta candidature.",
+    "titrePourquoiMobile": "Une équipe qui mise sur toi",
+    "introPourquoiMobile": "Une entreprise en croissance qui sait que la qualité commence par l’équipe."
+  },
+  "aPropos": {
+    "titreOnglet": "À propos – FKL Constructions",
+    "description": "Constructions FKL et les Couvertures Métalliques FKL inc. : revêtement extérieur et toiture métallique dans Lanaudière depuis 2018.",
+    "titre": "Deux entreprises,\nune même exigence",
+    "texte": "Constructions FKL et les Couvertures Métalliques FKL inc. réunissent le revêtement extérieur et la toiture métallique sous un même toit, dans Lanaudière depuis 2018.",
+    "image": {
+      "photo": "6e195f00b0031c768345b02c00ac88ca.jpg",
+      "ref": "6e195f00b0031c768345b02c00ac88ca"
+    },
+    "introHistoire": "Une croissance bâtie sur la confiance, un chantier à la fois.",
+    "histoire": [
+      {
+        "annee": "2018",
+        "titre": "Fondation de Constructions FKL",
+        "texte": "Francis-Karl Latour lance son entreprise d’installation de revêtement extérieur commercial. Steven Robitaille est à ses côtés dès le premier jour."
+      },
+      {
+        "annee": "2022",
+        "titre": "Steven devient associé",
+        "texte": "Bras droit de Francis-Karl depuis le début, Steven apporte son expertise en toitures métalliques et devient associé."
+      },
+      {
+        "annee": "2023",
+        "titre": "Les Couvertures Métalliques FKL inc.",
+        "texte": "Naissance de l’entreprise spécialisée en couvertures métalliques, fondée en partenariat avec Steven."
+      },
+      {
+        "annee": "Aujourd’hui",
+        "titre": "Une équipe en constante expansion",
+        "texte": "Deux entreprises, une même exigence, et de nouveaux membres qui se joignent à l’équipe."
+      }
+    ],
+    "introEquipe": "Francis et Steven allient leur expertise pour une transformation durable de vos bâtiments, et laissent toujours votre terrain propre après les travaux.",
+    "personnes": [
+      {
+        "role": "Fondateur",
+        "nom": "Francis-Karl Latour",
+        "entreprise": "Constructions FKL · Revêtement extérieur commercial",
+        "texte": "Entrepreneur à son compte, Francis-Karl tenait à bâtir ses propres entreprises. Il fonde Constructions FKL en 2018, puis les Couvertures Métalliques FKL inc. en 2023.",
+        "description": "Francis-Karl Latour, fondateur de Constructions FKL",
+        "cadrage": "center 12%",
+        "image": {
+          "photo": "fdf4936500d243305d42b6242ded8c70.jpg",
+          "ref": "fdf4936500d243305d42b6242ded8c70"
+        }
+      },
+      {
+        "role": "Associé",
+        "nom": "Steven Robitaille",
+        "entreprise": "Couvertures Métalliques FKL inc. · Toitures métalliques",
+        "texte": "Premier pionnier de FKL, Steven est le bras droit de Francis-Karl depuis 2018. Spécialiste des toitures métalliques, il devient associé en 2022.",
+        "description": "Steven Robitaille, associé chez Couvertures Métalliques FKL",
+        "cadrage": "center 18%",
+        "image": {
+          "photo": "38713d3f578a0f36540a987dd67b0924.jpg",
+          "ref": "38713d3f578a0f36540a987dd67b0924"
+        }
+      }
+    ],
+    "chiffres": [
+      {
+        "valeur": "2018",
+        "libelle": "Année de fondation",
+        "libelleMobile": "Fondation"
+      },
+      {
+        "valeur": "2",
+        "libelle": "Entreprises spécialisées",
+        "libelleMobile": "Entreprises"
+      },
+      {
+        "valeur": "100 km",
+        "libelle": "Autour de Joliette",
+        "libelleMobile": "Autour de Joliette"
+      }
+    ],
+    "engagements": [
+      {
+        "titre": "Un service clés en main",
+        "texte": "Toiture, revêtement ou les deux : un seul interlocuteur, du premier appel à la dernière vis."
+      },
+      {
+        "titre": "Un terrain laissé propre",
+        "texte": "Des conteneurs sur chaque chantier, pour que la seule trace de notre passage soit un travail bien fait."
+      },
+      {
+        "titre": "Un savoir-faire certifié",
+        "texte": "Membres de l’APCHQ, licenciés à la RBQ, et des matériaux de fournisseurs reconnus comme Vicwest, James Hardie et Panfab."
+      }
+    ],
+    "avis": [
+      {
+        "texte": "Vraiment contente des travaux effectués sur ma toiture. Service professionnel et courtois !",
+        "nom": "Natasha Dassylva",
+        "division": "Toiture"
+      },
+      {
+        "texte": "L’équipe a réalisé le plus beau revêtement que j’aie jamais vu.",
+        "nom": "Keven Lemay",
+        "division": "Revêtement"
+      },
+      {
+        "texte": "Une équipe jeune, dynamique et professionnelle. Un service exceptionnel pour notre toiture de tôle.",
+        "nom": "James Craveiro",
+        "division": "Toiture"
+      }
+    ],
+    "espritTitre": "Plus qu’une équipe de chantier",
+    "espritTexte": "Un travail soigné, c’est aussi une équipe qui se tient. En dehors des chantiers, on se retrouve pour des sorties en sea-doo, du camping et plus encore.",
+    "espritImage": {
+      "photo": "f0dd5bb9cf3e2b367df3deb612321387.jpg",
+      "ref": "f0dd5bb9cf3e2b367df3deb612321387"
+    },
+    "espritDescription": "Maison blanche avec toiture métallique brune et piscine, vue aérienne"
+  },
+  "formulaires": {
+    "adresseSoumission": "",
+    "adresseEmploi": ""
+  }
+}

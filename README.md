@@ -1,6 +1,25 @@
 # FKL Constructions – site web
 
-Site statique en HTML/CSS/JS, sans dépendance. Il faut seulement Node.js pour le générer.
+Site statique en HTML/CSS/JS, sans dépendance. Il faut seulement [Node.js](https://nodejs.org) et, pour publier, Git.
+
+## Gérer le site
+
+Double-cliquer sur `Gerer-le-site.cmd`, ou :
+
+```powershell
+node admin.js
+```
+
+Puis ouvrir http://127.0.0.1:8095.
+
+- **Modifier** les textes, les coordonnées, les postes, les avis, etc.
+- **Photos** : remplacer, ajouter, retirer ou réordonner. Les grandes photos sont réduites à 2000 px.
+- **Enregistrer** reconstruit le site sur cet ordinateur. « Voir le site » montre le résultat.
+- **Publier sur GitHub** fait le commit et l’envoi de `content/` et `site/`. Le dépôt est public.
+
+La page de gestion n’a pas de mot de passe : elle répond seulement à cet ordinateur et ne doit pas être mise en ligne. Les 30 dernières versions du contenu sont gardées dans `content/backups/`.
+
+## Sans la page de gestion
 
 ```powershell
 node build.js
@@ -14,15 +33,15 @@ Puis ouvrir http://localhost:8080.
 
 | Dossier / fichier | Contenu |
 |---|---|
-| `src/` | styles, scripts, liste des photos, configuration des formulaires |
-| `build.js` | contenu et gabarits des pages |
-| `design/photos/` | photos originales |
+| `content/` | textes (`content.json`) et photos |
+| `src/` | styles et scripts |
+| `build.js` | gabarits des pages |
+| `admin.js`, `admin/` | page de gestion |
 | `site/` | le site généré, à publier tel quel (ne pas modifier à la main) |
 
 ## À faire avant la mise en ligne
 
-1. **Photos** : voir `PHOTOS-MANQUANTES.md`. Elles doivent être redimensionnées et compressées (environ 1600 px de large) avant d’être ajoutées.
-2. **Formulaires** : inscrire les adresses de réception dans `src/config.js`. Sans elles, rien n’est envoyé et le visiteur en est averti. Le service qui reçoit doit revalider les champs et les fichiers et filtrer les pourriels.
-3. **Hébergement** : à choisir, avec la date de bascule de fklconstructions.com.
-4. **Avis Google** : « 5,0 – 15 avis » est écrit en dur.
-5. **Loi 25** : prévoir une politique de confidentialité liée aux formulaires.
+1. **Formulaires** : inscrire les adresses de réception (page de gestion, « Envoi des formulaires »). Sans elles, rien n’est envoyé et le visiteur en est averti. Le service qui reçoit doit revalider les champs et les fichiers et filtrer les pourriels.
+2. **Hébergement** : à choisir, avec la date de bascule de fklconstructions.com.
+3. **Avis Google** : la note et le nombre d’avis se mettent à jour à la main.
+4. **Loi 25** : prévoir une politique de confidentialité liée aux formulaires.
